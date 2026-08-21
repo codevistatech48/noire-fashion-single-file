@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOIRÉ — Modern Fashion House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:"DM Sans",sans-serif;background:#f3f0ea;color:#181817}button,a{font:inherit}a{text-decoration:none;color:inherit}.loader{position:fixed;inset:0;background:#121210;color:#f3f0ea;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .9s,visibility .9s}.loader.hide{opacity:0;visibility:hidden;pointer-events:none}.loader-word{font:600 4rem/1 "Playfair Display",serif;letter-spacing:.15em}.count{font-size:1.15rem;margin-top:32px}.loader-line{width:160px;height:1px;background:#4b4b47;margin:12px 0}.loader-line span{display:block;height:100%;width:0;background:#eee;animation:loadline 3s linear forwards}@keyframes loadline{to{width:100%}}.loader p{font-size:9px;letter-spacing:.25em;color:#9c9c94}.arrival{position:fixed;inset:0;z-index:9998;background:#ebe7df;display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.72fr) minmax(0,1fr);overflow:hidden;opacity:1;transition:opacity 1s,visibility 1s}.arrival.done{opacity:0;visibility:hidden;pointer-events:none}.arrival-side{position:relative;overflow:hidden;height:100%;display:flex;align-items:stretch;background:#d9d4cb}.arrival-side img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block;filter:saturate(.92);transform:translateX(0) scale(1);opacity:1}.arrival-girl img{object-position:center 16%}.arrival-boy img{object-position:center 12%}.arrival:not(.active) .arrival-side img{opacity:0}.arrival.active .arrival-girl img{animation:girlEnter 1.55s cubic-bezier(.16,1,.3,1) both}.arrival.active .arrival-boy img{animation:boyEnter 1.55s cubic-bezier(.16,1,.3,1) both}.arrival-girl{animation:none}.arrival-boy{animation:none}.arrival-side:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(235,231,223,.2),transparent 25%,transparent 75%,rgba(235,231,223,.2));z-index:1;pointer-events:none}.arrival-side:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.38),transparent 48%);z-index:1;pointer-events:none}.arrival-side span{position:absolute;z-index:2;bottom:28px;left:28px;color:#fff;font-size:10px;letter-spacing:.2em}.arrival-center{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;z-index:3;background:#ebe7df;box-shadow:0 0 70px rgba(20,20,18,.08)}.arrival-kicker,.eyebrow{font-size:9px;letter-spacing:.24em;font-weight:600}.arrival-center h1{font:600 clamp(3.5rem,7vw,7rem)/.9 "Playfair Display",serif;letter-spacing:.08em;margin:20px 0 10px}.arrival-center p{color:#686760}.arrival-message{font-size:11px!important;letter-spacing:.3em;font-weight:600;color:#171715!important;opacity:0;transform:translateY(12px)}.arrival.active .arrival-message{animation:messageReveal .8s ease .55s forwards}.arrival-center button{margin-top:34px;border:1px solid #171715;background:#171715;color:#fff;padding:14px 25px;letter-spacing:.16em;font-size:10px;cursor:pointer;transition:.3s;opacity:0;transform:translateY(12px)}.arrival.active .arrival-center button{animation:messageReveal .8s ease .75s forwards}.arrival-center button:hover{background:transparent;color:#171715}.arrival-center button span{margin-left:10px}@keyframes girlEnter{from{transform:translateX(-115%) scale(1.02);opacity:0}to{transform:translateX(0) scale(1);opacity:1}}@keyframes boyEnter{from{transform:translateX(115%) scale(1.02);opacity:0}to{transform:translateX(0) scale(1);opacity:1}}@keyframes messageReveal{to{opacity:1;transform:translateY(0)}}.site{opacity:0;transition:opacity 1s}.site.show{opacity:1}.nav{height:74px;display:flex;align-items:center;justify-content:space-between;padding:0 4vw;border-bottom:1px solid #d5d1c8;position:sticky;top:0;z-index:100;background:rgba(243,240,234,.92);backdrop-filter:blur(14px)}.logo{font:600 1.35rem "Playfair Display",serif;letter-spacing:.1em}.logo span{font:9px "DM Sans"}.nav nav{display:flex;gap:30px;font-size:10px;letter-spacing:.13em;text-transform:uppercase}.nav nav a{position:relative}.nav nav a:after{content:"";position:absolute;bottom:-7px;left:0;width:0;height:1px;background:#181817;transition:.3s}.nav nav a:hover:after{width:100%}.bag-btn{border:0;background:none;text-transform:uppercase;font-size:10px;letter-spacing:.13em;cursor:pointer}.bag-btn span{margin-left:7px;border:1px solid #181817;border-radius:50%;display:inline-grid;place-items:center;width:20px;height:20px}.hero{height:calc(100vh - 74px);min-height:650px;position:relative;overflow:hidden;color:#fff}.hero-showroom{width:100%;height:100%;object-fit:cover;object-position:center;filter:brightness(.58);animation:heroZoom 12s ease-out forwards}@keyframes heroZoom{from{transform:scale(1.08)}to{transform:scale(1)}}.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.56),transparent 70%)}.hero-copy{position:absolute;left:8vw;top:50%;transform:translateY(-45%);max-width:560px}.hero-copy h2{font:600 clamp(3.5rem,7vw,7rem)/.85 "Playfair Display",serif;margin:20px 0}.hero-copy h2 i,.about-copy h2 i{font-weight:500}.hero-text{max-width:410px;line-height:1.7;color:#ddd;margin-bottom:28px;font-size:14px}.hero-cta{display:inline-flex;gap:28px;align-items:center;border-bottom:1px solid #fff;padding-bottom:10px;font-size:10px;letter-spacing:.17em}.hero-corner{position:absolute;right:4vw;bottom:28px;font-size:9px;letter-spacing:.2em}.duo-intro{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#bcb8af}.duo-card{height:620px;position:relative;overflow:hidden;cursor:pointer}.duo-card img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.65,.2,1),filter .6s}.women-panel img{object-position:center 18%;}.men-panel img{object-position:center 18%;}.duo-card:hover img{transform:scale(1.07)}.duo-overlay{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.65),transparent 60%)}.duo-text{position:absolute;left:40px;bottom:35px;color:#fff}.duo-text span{font-size:10px;letter-spacing:.2em}.duo-text h3{font:500 4rem "Playfair Display",serif;margin:8px 0}.duo-text b{font-size:9px;letter-spacing:.2em}.collection{padding:120px 5vw}.dark-section{background:#171716;color:#f3f0ea}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:55px}.section-head h2{font:500 clamp(3.3rem,6vw,6rem)/.9 "Playfair Display",serif;margin-top:12px}.section-note{max-width:300px;font-size:12px;line-height:1.7;color:#77746d}.dark-section .section-note{color:#a7a59d}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product-card{cursor:pointer}.product-media{height:560px;overflow:hidden;position:relative;background:#e6e2da;perspective:1200px}.roll-stage{position:absolute;inset:0;display:grid;place-items:center;transform-style:preserve-3d;transition:transform .25s ease}.roll-face{position:absolute;inset:0;display:grid;place-items:center;transform-style:preserve-3d;backface-visibility:hidden}.roll-front{transform:rotateY(0deg) translateZ(1px)}.roll-back{transform:rotateY(180deg) translateZ(1px)}.roll-image{width:100%;height:100%;object-fit:contain;display:block;transform-origin:center center;backface-visibility:hidden;will-change:transform;filter:drop-shadow(0 18px 20px rgba(0,0,0,.12))}.product-card:hover .roll-stage{animation:productRoll360 2.1s linear infinite}.product-card:hover .rollover{opacity:1;transform:translateY(0)}.rollover{position:absolute;left:15px;bottom:15px;font-size:8px;letter-spacing:.2em;background:rgba(255,255,255,.9);padding:8px 10px;opacity:0;transform:translateY(8px);transition:.4s;z-index:3}@keyframes productRoll360{from{transform:rotateY(0deg)}to{transform:rotateY(360deg)}}.product-meta{display:flex;justify-content:space-between;padding:16px 1px 0;font-size:11px}.product-meta h3{font-weight:500}.product-meta p{color:#77746d}.product-meta .price{color:inherit}.dark-section .product-meta p{color:#aaa79f}.dark-section .product-media{background:#252523}.about{display:grid;grid-template-columns:1fr 1fr;min-height:700px;background:#dedbd3}.about-image{overflow:hidden}.about-image img{width:100%;height:100%;object-fit:cover;filter:grayscale(.2)}.about-copy{display:flex;flex-direction:column;justify-content:center;padding:8vw}.about-copy h2{font:500 clamp(3rem,5vw,5.5rem)/.9 "Playfair Display",serif;margin:24px 0 35px}.about-copy>p:not(.eyebrow){font-size:14px;line-height:1.9;color:#5f5d57;max-width:460px}.about-stat{display:flex;align-items:center;gap:20px;margin-top:50px}.about-stat strong{font:500 2rem "Playfair Display"}.about-stat span{font-size:9px;letter-spacing:.17em}.faq{padding:120px 12vw}.faq-list{margin-top:50px;border-top:1px solid #c8c4bc}.faq-item{width:100%;border:0;border-bottom:1px solid #c8c4bc;background:none;padding:25px 0;text-align:left;cursor:pointer;position:relative}.faq-item span{font:500 1.1rem "Playfair Display"}.faq-item b{float:right;font-size:20px;font-weight:400;transition:.3s}.faq-item p{max-height:0;overflow:hidden;opacity:0;transition:.5s;max-width:700px;line-height:1.8;color:#68665f;font-size:12px;padding-right:40px}.faq-item.open p{max-height:130px;opacity:1;padding-top:17px}.faq-item.open b{transform:rotate(45deg)}footer{background:#141412;color:#f3f0ea;padding:65px 5vw 25px}.footer-top{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:start;border-bottom:1px solid #3c3b37;padding-bottom:55px}.footer-logo{font:500 2.6rem "Playfair Display";letter-spacing:.1em}.footer-top p{font-size:9px;letter-spacing:.18em;color:#aaa79f}.footer-top div:last-child{display:flex;flex-direction:column;gap:12px;align-items:flex-end;font-size:10px;letter-spacing:.13em}.footer-bottom{display:flex;justify-content:space-between;padding-top:22px;font-size:8px;letter-spacing:.15em;color:#8c8a83}.product-modal{position:fixed;inset:0;background:#eeece6;z-index:500;display:grid;grid-template-columns:1fr 420px;transform:translateX(100%);transition:transform .8s cubic-bezier(.77,0,.18,1);visibility:hidden}.product-modal.open{transform:translateX(0);visibility:visible}.modal-media{height:100%;position:relative;overflow:hidden;background:#ddd}.modal-media img{width:100%;height:100%;object-fit:contain;background:#e5e2db;filter:drop-shadow(0 25px 30px rgba(0,0,0,.14));animation:modalImg .7s both}.modal-index{position:absolute;left:30px;bottom:25px;font-size:9px;letter-spacing:.18em}.modal-info{padding:11vh 5vw 6vh 4vw;display:flex;flex-direction:column;justify-content:center}.modal-info h2{font:500 clamp(2.5rem,4vw,4.5rem)/.9 "Playfair Display";margin:18px 0}.modal-price{font-size:14px;margin-bottom:25px}.modal-desc{font-size:12px;line-height:1.8;color:#69665f;max-width:350px;margin-bottom:35px}.modal-info label{font-size:9px;letter-spacing:.2em;margin-bottom:13px}.sizes{display:flex;gap:8px;margin-bottom:30px}.size{width:43px;height:43px;border:1px solid #c7c3bb;background:none;cursor:pointer;font-size:10px}.size.active{background:#171716;color:#fff;border-color:#171716}.add-btn{border:1px solid #171716;background:#171716;color:#fff;padding:17px;text-align:left;font-size:10px;letter-spacing:.16em;cursor:pointer;display:flex;justify-content:space-between}.modal-close{position:absolute;right:25px;top:20px;z-index:5;border:0;background:none;font-size:30px;cursor:pointer;font-weight:200}.bag-drawer{position:fixed;right:0;top:0;height:100%;width:min(420px,100%);background:#f3f0ea;z-index:600;transform:translateX(100%);transition:.6s cubic-bezier(.77,0,.18,1);box-shadow:-15px 0 50px rgba(0,0,0,.08);padding:30px}.bag-drawer.open{transform:none}.bag-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ccc8c0;padding-bottom:20px}.bag-head h2{font:500 2rem "Playfair Display"}.bag-head button{border:0;background:none;font-size:28px;cursor:pointer}.bag-item{display:flex;gap:15px;padding:20px 0;border-bottom:1px solid #d2cec5}.bag-item img{width:75px;height:90px;object-fit:contain;background:#e6e2da}.bag-item h4{font-weight:500;margin:5px 0}.bag-item p{font-size:10px;color:#777}.bag-foot{position:absolute;bottom:25px;left:30px;right:30px}.bag-foot>div{display:flex;justify-content:space-between;border-top:1px solid #ccc8c0;padding:20px 0}.bag-foot button{width:100%;padding:16px;border:0;background:#171716;color:#fff;font-size:10px;letter-spacing:.18em}.toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,20px);background:#171716;color:#fff;padding:12px 18px;font-size:10px;letter-spacing:.1em;opacity:0;z-index:900;transition:.4s}.toast.show{opacity:1;transform:translate(-50%,0)}@keyframes modalImg{from{opacity:0;transform:scale(1.03)}to{opacity:1;transform:scale(1)}}@media(max-width:900px){.nav nav{gap:12px}.product-grid{grid-template-columns:repeat(2,1fr)}.product-media{height:480px}.product-modal{grid-template-columns:1fr}.modal-media{height:60vh}.modal-info{padding:30px}.modal-close{color:#171716}.arrival{grid-template-columns:1fr 1fr}.arrival-center{position:absolute;inset:0;background:rgba(235,231,223,.84);width:60%;margin:auto;height:max-content;align-self:center}.about{grid-template-columns:1fr}.about-image{height:500px}.footer-top{grid-template-columns:1fr;gap:25px}.footer-top div:last-child{align-items:flex-start}.hero-copy{left:7vw}.duo-card{height:500px}}@media(max-width:620px){.arrival-girl img{object-position:center 13%}.arrival-boy img{object-position:center 10%}.nav{padding:0 18px}.nav nav{display:none}.hero{min-height:620px}.hero-copy h2{font-size:3.5rem}.duo-intro{grid-template-columns:1fr}.duo-card{height:480px}.collection{padding:80px 18px}.section-head{display:block}.section-note{margin-top:20px}.product-grid{grid-template-columns:1fr 1fr;gap:10px}.product-media{height:360px}.product-meta{font-size:9px}.arrival-side span{left:10px;bottom:15px}.arrival-center{width:78%}.arrival-center h1{font-size:3.2rem}.loader-word{font-size:3rem}.faq{padding:80px 25px}.footer-bottom{flex-direction:column;gap:10px}.hero-corner{display:none}.about-copy{padding:60px 25px}.modal-media{height:52vh}.modal-info{padding:25px}.modal-info h2{font-size:2.7rem}}
+@media(max-width:900px){.women-panel img{object-position:center 16%;}}
+@media(max-width:620px){.women-panel img{object-position:center 14%;}}
+
+</style>
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-word">NOIRÉ</div>
+    <div class="count" id="count">3</div>
+    <div class="loader-line"><span></span></div>
+    <p>PREPARING THE HOUSE</p>
+  </div>
+
+  <section class="arrival" id="arrival">
+    <div class="arrival-side arrival-girl">
+      <img src="images/women model.jpeg" alt="Women model">
+      <span>01 / WOMEN</span>
+    </div>
+    <div class="arrival-center">
+      <div class="arrival-kicker">THE NEW SEASON</div>
+      <h1>NOIRÉ</h1>
+      <p class="arrival-message" id="arrivalMessage">ENTER THE SHOWROOM</p>
+      <button id="enterStore">ENTER THE SHOWROOM <span>→</span></button>
+    </div>
+    <div class="arrival-side arrival-boy">
+      <img src="images/men model.jpeg" alt="Men model">
+      <span>02 / MEN</span>
+    </div>
+  </section>
+
+  <div class="site" id="site">
+    <header class="nav">
+      <a class="logo" href="#home">NOIRÉ<span>®</span></a>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#women">Women</a>
+        <a href="#men">Men</a>
+        <a href="#accessories">Accessories</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button class="bag-btn" id="bagBtn">Bag <span id="bagCount">0</span></button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <img class="hero-showroom" src="images/showroom.jpeg" alt="NOIRÉ showroom">
+        <div class="hero-shade"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">NOIRÉ / AUTUMN WINTER 2026</p>
+          <h2>THE HOUSE<br><i>OF STYLE.</i></h2>
+          <p class="hero-text">A curated wardrobe for every side of you. Explore our latest women's, men's and accessory collections.</p>
+          <a class="hero-cta" href="#women">EXPLORE COLLECTION <span>→</span></a>
+        </div>
+        <div class="hero-corner">SHOWROOM / 01</div>
+      </section>
+
+      <section class="duo-intro">
+        <div class="duo-card women-panel" onclick="document.querySelector('#women').scrollIntoView({behavior:'smooth'})">
+          <img src="images/women model 2.jpeg" alt="Women's collection">
+          <div class="duo-overlay"></div>
+          <div class="duo-text"><span>01</span><h3>Women</h3><b>DISCOVER →</b></div>
+        </div>
+        <div class="duo-card men-panel" onclick="document.querySelector('#men').scrollIntoView({behavior:'smooth'})">
+          <img src="images/men model 2.jpeg" alt="Men's collection">
+          <div class="duo-overlay"></div>
+          <div class="duo-text"><span>02</span><h3>Men</h3><b>DISCOVER →</b></div>
+        </div>
+      </section>
+
+      <section class="collection" id="women">
+        <div class="section-head">
+          <div><p class="eyebrow">COLLECTION / 01</p><h2>Women</h2></div>
+          <p class="section-note">Sculpted silhouettes, soft movement and quiet confidence.</p>
+        </div>
+        <div class="product-grid" id="womenGrid"></div>
+      </section>
+
+      <section class="collection dark-section" id="men">
+        <div class="section-head">
+          <div><p class="eyebrow">COLLECTION / 02</p><h2>Men</h2></div>
+          <p class="section-note">Clean tailoring and relaxed essentials made for modern living.</p>
+        </div>
+        <div class="product-grid" id="menGrid"></div>
+      </section>
+
+      <section class="collection" id="accessories">
+        <div class="section-head">
+          <div><p class="eyebrow">COLLECTION / 03</p><h2>Accessories</h2></div>
+          <p class="section-note">The finishing details — jewelry, watches and pieces that stay with you.</p>
+        </div>
+        <div class="product-grid" id="accessoriesGrid"></div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-image"><img src="images/showroom.jpeg" alt="NOIRÉ showroom"></div>
+        <div class="about-copy">
+          <p class="eyebrow">THE HOUSE</p>
+          <h2>Less noise.<br><i>More presence.</i></h2>
+          <p>NOIRÉ is an independent fashion house built around timeless silhouettes, thoughtful details and the freedom to dress for yourself. We design collections that move between occasion and everyday life without losing their edge.</p>
+          <div class="about-stat"><strong>2026</strong><span>NEW CHAPTER / INDIA</span></div>
+        </div>
+      </section>
+
+      <section class="faq" id="faq">
+        <div class="section-head"><div><p class="eyebrow">QUESTIONS</p><h2>FAQ</h2></div></div>
+        <div class="faq-list">
+          <button class="faq-item"><span>How do I choose my size?</span><b>+</b><p>Open any product and use the size selector on the left side of the product view. The selected size is highlighted before adding to bag.</p></button>
+          <button class="faq-item"><span>Can I return an item?</span><b>+</b><p>Yes. Items can be returned within 14 days in original condition. This demo storefront does not process real payments or returns.</p></button>
+          <button class="faq-item"><span>Are these products available online?</span><b>+</b><p>This is a front-end fashion store concept. Product, bag and checkout interactions are designed for demonstration.</p></button>
+          <button class="faq-item"><span>How does the rollover image work?</span><b>+</b><p>Hover over a product card to see the original product image perform a smooth 360° circular rollover. Click it to open the focused product view.</p></button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-top"><div class="footer-logo">NOIRÉ®</div><p>THE MODERN FASHION HOUSE.</p><div><a href="#women">Women</a><a href="#men">Men</a><a href="#accessories">Accessories</a></div></div>
+      <div class="footer-bottom"><span>© 2026 NOIRÉ. ALL RIGHTS RESERVED.</span><span>MADE FOR THE BOLD.</span></div>
+    </footer>
+  </div>
+
+  <div class="product-modal" id="productModal">
+    <button class="modal-close" id="modalClose">×</button>
+    <div class="modal-media"><img id="modalImage" src="" alt=""><div class="modal-index">PRODUCT / 01</div></div>
+    <aside class="modal-info">
+      <p class="eyebrow" id="modalCategory"></p>
+      <h2 id="modalName"></h2>
+      <div class="modal-price" id="modalPrice"></div>
+      <p class="modal-desc">Designed for a confident silhouette with considered details. Select your preferred size and add it to your bag.</p>
+      <label>SIZE</label>
+      <div class="sizes" id="sizes"></div>
+      <button class="add-btn" id="addBtn">ADD TO BAG <span>→</span></button>
+    </aside>
+  </div>
+
+  <div class="bag-drawer" id="bagDrawer">
+    <div class="bag-head"><h2>Your Bag</h2><button id="bagClose">×</button></div>
+    <div id="bagItems"></div>
+    <div class="bag-foot"><div><span>Subtotal</span><strong id="subtotal">₹0</strong></div><button>CHECKOUT →</button></div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script>
+const womenProducts=[
+ {name:"Floral Kurta Set",price:2890,img:"female 1_cut.png",hover:"women model 2.jpeg",category:"WOMEN / DRESS"},
+ {name:"Silk Draped Saree",price:5490,img:"female 2_cut.png",hover:"women model.jpeg",category:"WOMEN / DRESS"},
+ {name:"Ruched Mini Dress",price:3290,img:"female 3_cut.png",hover:"women model 2.jpeg",category:"WOMEN / DRESS"},
+ {name:"Olive Sculpt Dress",price:3790,img:"female 4_cut.png",hover:"women model.jpeg",category:"WOMEN / DRESS"},
+ {name:"Red Evening Dress",price:4290,img:"female 5_cut.png",hover:"women model 2.jpeg",category:"WOMEN / DRESS"}
+];
+const menProducts=[
+ {name:"Ombré Shirt & Trouser",price:3490,img:"men 1_cut.png",hover:"men model.jpeg",category:"MEN / SHIRT"},
+ {name:"Striped Resort Shirt",price:2790,img:"men 2_cut.png",hover:"men model three.jpeg",category:"MEN / SHIRT"},
+ {name:"Chocolate Tailored Shirt",price:2590,img:"men 3_cut.png",hover:"men model.jpeg",category:"MEN / SHIRT"},
+ {name:"Relaxed Grey Suit",price:6990,img:"men 4_cut.png",hover:"men model 2.jpeg",category:"MEN / TAILORING"},
+ {name:"Noiré Navy Suit",price:7490,img:"men suit_cut.png",hover:"men model 2.jpeg",category:"MEN / TAILORING"}
+];
+const accessoryProducts=[
+ {name:"Chain & Watch Set",price:4590,img:"men accessories 1_cut.png",hover:"men accessories 2.jpeg",category:"ACCESSORIES / MEN"},
+ {name:"Noir Watch Set",price:5290,img:"men accessories 2_cut.png",hover:"men accessories 1.jpeg",category:"ACCESSORIES / MEN"},
+ {name:"Pearl Jewellery Set",price:3990,img:"women accessories 3_cut.png",hover:"women acessories 2.jpeg",category:"ACCESSORIES / WOMEN"},
+ {name:"Gold Edit",price:3190,img:"women acessories 2_cut.png",hover:"women accessories.jpeg",category:"ACCESSORIES / WOMEN"},
+ {name:"Signature Accessories",price:4890,img:"women accessories_cut.png",hover:"women accessories 3.jpeg",category:"ACCESSORIES / WOMEN"}
+];
+let currentProduct=null, selectedSize="M", bag=[];
+
+const money=n=>"₹"+n.toLocaleString("en-IN");
+function card(p,i){
+ return `<article class="product-card" data-index="${i}" onclick='openProduct(${JSON.stringify(p).replace(/'/g,"&#39;")})'>
+   <div class="product-media">
+     <div class="roll-stage">
+       <div class="roll-face roll-front"><img class="roll-image" src="images/${p.img}" alt="${p.name}"></div>
+       <div class="roll-face roll-back"><img class="roll-image" src="images/${p.img}" alt="${p.name}"></div>
+     </div>
+     <span class="rollover">ROLL OVER · 360°</span>
+   </div>
+   <div class="product-meta"><div><h3>${p.name}</h3><p>${p.category}</p></div><span class="price">${money(p.price)}</span></div>
+ </article>`
+}
+document.getElementById("womenGrid").innerHTML=womenProducts.map(card).join("");
+document.getElementById("menGrid").innerHTML=menProducts.map(card).join("");
+document.getElementById("accessoriesGrid").innerHTML=accessoryProducts.map(card).join("");
+
+const loader=document.getElementById("loader"), countEl=document.getElementById("count"), arrival=document.getElementById("arrival"), site=document.getElementById("site");
+let n=3;
+let showroomTimer;
+
+// Countdown first. The model entrance animation starts only AFTER the countdown,
+// so the left/right movement is actually visible to the visitor.
+const timer=setInterval(()=>{
+  n--;
+  countEl.textContent=n;
+  if(n===0){
+    clearInterval(timer);
+    setTimeout(()=>{
+      loader.classList.add("hide");
+      arrival.classList.add("active");
+      showroomTimer=setTimeout(()=>{
+        if(!arrival.classList.contains("done")) enterStore();
+      },4800);
+    },350);
+  }
+},1000);
+
+document.getElementById("enterStore").onclick=enterStore;
+function enterStore(){
+  clearTimeout(showroomTimer);
+  arrival.classList.add("done");
+  site.classList.add("show");
+  document.body.style.overflow="auto";
+}
+
+
+function openProduct(p){
+ currentProduct=p; selectedSize="M";
+ document.getElementById("modalImage").src="images/"+p.img;
+ document.getElementById("modalName").textContent=p.name;
+ document.getElementById("modalPrice").textContent=money(p.price);
+ document.getElementById("modalCategory").textContent=p.category;
+ document.getElementById("sizes").innerHTML=["XS","S","M","L","XL"].map(s=>`<button class="size ${s==="M"?"active":""}" onclick="selectSize('${s}',this)">${s}</button>`).join("");
+ document.getElementById("productModal").classList.add("open");
+ document.body.style.overflow="hidden";
+}
+function selectSize(s,el){selectedSize=s;document.querySelectorAll(".size").forEach(x=>x.classList.remove("active"));el.classList.add("active")}
+document.getElementById("modalClose").onclick=()=>{document.getElementById("productModal").classList.remove("open");document.body.style.overflow="auto"};
+document.getElementById("addBtn").onclick=()=>{
+ if(!currentProduct)return;
+ bag.push({...currentProduct,size:selectedSize});
+ renderBag(); toast("ADDED TO BAG · "+currentProduct.name.toUpperCase());
+};
+function renderBag(){
+ document.getElementById("bagCount").textContent=bag.length;
+ document.getElementById("bagItems").innerHTML=bag.length?bag.map((p,i)=>`<div class="bag-item"><img src="images/${p.img}" alt=""><div><h4>${p.name}</h4><p>SIZE ${p.size}</p><p>${money(p.price)}</p></div></div>`).join(""):`<p style="padding:30px 0;color:#777;font-size:12px">Your bag is waiting for something special.</p>`;
+ document.getElementById("subtotal").textContent=money(bag.reduce((a,p)=>a+p.price,0));
+}
+document.getElementById("bagBtn").onclick=()=>document.getElementById("bagDrawer").classList.add("open");
+document.getElementById("bagClose").onclick=()=>document.getElementById("bagDrawer").classList.remove("open");
+
+document.querySelectorAll(".faq-item").forEach(item=>item.onclick=()=>item.classList.toggle("open"));
+function toast(msg){const t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),1800)}
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){document.getElementById("productModal").classList.remove("open");document.getElementById("bagDrawer").classList.remove("open");document.body.style.overflow="auto"}});
+</script>
+</body>
+</html>
